@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "f470ba3a0c25f6d9000f93c871aa23e2ee80b097172b70eb0d2e14747c2fa13a",
-      "source": {
-        "revision": "2c21b1b3f746e6d2146c6120c2781ff9f2fdb83b",
-        "path": "README.md",
-        "sha256": "44cf4b07aeefd05681a793c7ba531cd67bf14204a5c62559e18788408bf03848",
-        "authors": [
-          "Jud McCranie"
-        ],
-        "locator": "McCranie comment, line 6, converse conjecture",
-        "prior_credit": "Jud McCranie proposed the converse. Later work established the squarefree restriction."
-      },
       "reading": {
         "en": {
           "statement": "For every qualifying composite integer $n$, there is a prime quadruplet $p,p+2,p+6,p+8$ such that $n=p(p+8)$.",
@@ -35,7 +23,43 @@
           "title": "双算术函数同时跳跃的素数四元组刻画",
           "value": "固定不加平方自由条件的逆命题，使验证覆盖原猜想的全部范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The shift is exactly twelve and the argument permits repeated prime factors in the input.",
+        "correspondence": {
+          "conclusion": "Freeze the unrestricted converse with no squarefree assumption so verification settles the original conjecture.",
+          "correspondence": "The target applies the member and prime-quadruplet predicates to the exact quantified range in the cited passage.",
+          "definitions": "The member predicate combines compositeness and both exact jump equations.",
+          "hypotheses": "All composite natural numbers satisfying both equations are included.",
+          "reviewer": "site-review-EgFziY18h-TRW1dN4eKyTuDjlbhmfC4zIXC2tN5QORg",
+          "scope": "The shift is exactly twelve and the argument permits repeated prime factors in the input.",
+          "source_statement": "Freeze the unrestricted converse with no squarefree assumption so verification settles the original conjecture."
+        },
+        "dependencies": "Uses Mathlib’s natural-number totient, positive divisors, primality and sums.",
+        "domains": "All composite natural numbers satisfying both equations are included.",
+        "evidence": {
+          "audit_sha256": "2b9f79512b455eeb4512e225c57f331da7bdf3f7ec211bc8db65405f7c998262",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4eaa94869ea4115c7a4cd7129a22170aa1cdc7f5a7d709c508e31dc30d3384b2"
+        },
+        "nonvacuity": "Sixty-five and two hundred nine satisfy both equations and the predicted factorization.",
+        "preparer": "site-publication-2c21b1b3f746e6d2146c6120c2781ff9f2fdb83b",
+        "reviewer": "site-review-EgFziY18h-TRW1dN4eKyTuDjlbhmfC4zIXC2tN5QORg",
+        "source_sha256": "44cf4b07aeefd05681a793c7ba531cd67bf14204a5c62559e18788408bf03848",
+        "target_digest": "f470ba3a0c25f6d9000f93c871aa23e2ee80b097172b70eb0d2e14747c2fa13a"
+      },
+      "source": {
+        "authors": [
+          "Jud McCranie"
+        ],
+        "locator": "McCranie comment, line 6, converse conjecture",
+        "path": "README.md",
+        "prior_credit": "Jud McCranie proposed the converse. Later work established the squarefree restriction.",
+        "revision": "2c21b1b3f746e6d2146c6120c2781ff9f2fdb83b",
+        "sha256": "44cf4b07aeefd05681a793c7ba531cd67bf14204a5c62559e18788408bf03848"
+      },
+      "state": "ready",
+      "target_digest": "f470ba3a0c25f6d9000f93c871aa23e2ee80b097172b70eb0d2e14747c2fa13a"
     }
   }
 }
