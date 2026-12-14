@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-025756-2692-SimultaneousArithmeticJumpsComeFromPrimeQuadruplets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f470ba3a0c25f6d9000f93c871aa23e2ee80b097172b70eb0d2e14747c2fa13a",
+      "source": {
+        "revision": "2c21b1b3f746e6d2146c6120c2781ff9f2fdb83b",
+        "path": "README.md",
+        "sha256": "44cf4b07aeefd05681a793c7ba531cd67bf14204a5c62559e18788408bf03848",
+        "authors": [
+          "Jud McCranie"
+        ],
+        "locator": "McCranie comment, line 6, converse conjecture",
+        "prior_credit": "Jud McCranie proposed the converse. Later work established the squarefree restriction."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every qualifying composite integer $n$, there is a prime quadruplet $p,p+2,p+6,p+8$ such that $n=p(p+8)$.",
+          "title": "Prime quadruplet characterization of simultaneous arithmetic jumps",
+          "value": "Freeze the unrestricted converse with no squarefree assumption so verification settles the original conjecture."
+        },
+        "zh": {
+          "statement": "每个满足双跳条件的合数 $n$ 都能写成 $n=p(p+8)$，其中 $p,p+2,p+6,p+8$ 均为素数。",
+          "title": "双算术函数同时跳跃的素数四元组刻画",
+          "value": "固定不加平方自由条件的逆命题，使验证覆盖原猜想的全部范围。"
+        }
+      }
+    }
+  }
 }
