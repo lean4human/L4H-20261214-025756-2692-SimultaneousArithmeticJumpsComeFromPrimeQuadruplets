@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零和一由合数条件排除。猜想包括任意大小的合数，上界和平方自由条件均未加到量词。",
+      "clause": "source-1",
+      "conclusion": "存在的见证既要生成原输入，又要满足全部四条素性条件，因此给出猜想所需的完整分解。",
+      "definitions": "成员谓词包含合数和两条独立的加十二等式。四元组依次取起始值和偏移二、六、八的值。",
+      "dependencies": "Nat.Prime 检验自然数素性，Nat.totient 给出欧拉函数，有限除数和给出另一条等式。",
+      "hypotheses": "目标只假定数列的成员条件。它允许任一端含重复素因子，也允许有三个或更多不同素因子的输入。",
+      "nonvacuity": "六十五来自起点五，二百零九来自起点十一。直接计算两项均满足成员定义及猜想的分解。",
+      "quantifiers": "对任意满足原定义的自然数，目标要求存在一个自然数起始值。该见证必须同时满足四个素性条件及乘积分解。",
+      "scope_and_credit": "OEIS 第六行把猜想归于 Jud McCranie。后续文献的半素数、双平方自由和有限搜索结论均只覆盖部分输入。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4eaa94869ea4115c7a4cd7129a22170aa1cdc7f5a7d709c508e31dc30d3384b2",
+  "repository": "lean4human/L4H-20261214-025756-2692-SimultaneousArithmeticJumpsComeFromPrimeQuadruplets",
+  "reviewer_operation": "site-review-EgFziY18h-TRW1dN4eKyTuDjlbhmfC4zIXC2tN5QORg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "核对固定版第六行的最后一句及前一句所定义的形式。目标覆盖每个合格合数和四元组的全部要求。后续论文中的特殊情形及有限计算没有改变本目标的量词。",
+  "source_digest": "44cf4b07aeefd05681a793c7ba531cd67bf14204a5c62559e18788408bf03848",
+  "target_id": "proposition"
+}
