@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "I conjecture that all members of the sequence are of this form.",
+      "id": "source-1",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ n : ℕ, a056777Member n → ∃ p : ℕ, a056777PrimeQuartet p ∧ n = p * (p + 8)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-2c21b1b3f746e6d2146c6120c2781ff9f2fdb83b",
+  "reading": {
+    "en": {
+      "contribution": "Freeze the unrestricted converse with no squarefree assumption so verification settles the original conjecture.",
+      "credit": "Jud McCranie proposed the converse. Later work established the squarefree restriction.",
+      "motivation": "Compare composite jump solutions with the arithmetic descriptions in the frozen sequence.",
+      "statement": "For every qualifying composite integer $n$, there is a prime quadruplet $p,p+2,p+6,p+8$ such that $n=p(p+8)$.",
+      "title": "Prime quadruplet characterization of simultaneous arithmetic jumps"
+    },
+    "zh": {
+      "contribution": "固定不加平方自由条件的逆命题，使验证覆盖原猜想的全部范围。",
+      "credit": "按固定数列及所引论文标注原作者和后续研究者。",
+      "motivation": "核对固定数列中的合数跳跃条件及其算术描述。",
+      "statement": "每个满足双跳条件的合数 $n$ 都能写成 $n=p(p+8)$，其中 $p,p+2,p+6,p+8$ 均为素数。",
+      "title": "双算术函数同时跳跃的素数四元组刻画"
+    }
+  },
+  "repository": "lean4human/L4H-20261214-025756-2692-SimultaneousArithmeticJumpsComeFromPrimeQuadruplets",
+  "review_scope": {
+    "boundary_cases": "The shift is exactly twelve and the argument permits repeated prime factors in the input.",
+    "correspondence": {
+      "conclusion": "Freeze the unrestricted converse with no squarefree assumption so verification settles the original conjecture.",
+      "correspondence": "The target applies the member and prime-quadruplet predicates to the exact quantified range in the cited passage.",
+      "definitions": "The member predicate combines compositeness and both exact jump equations.",
+      "hypotheses": "All composite natural numbers satisfying both equations are included.",
+      "reviewer": "site-review-EgFziY18h-TRW1dN4eKyTuDjlbhmfC4zIXC2tN5QORg",
+      "scope": "The shift is exactly twelve and the argument permits repeated prime factors in the input.",
+      "source_statement": "Freeze the unrestricted converse with no squarefree assumption so verification settles the original conjecture."
+    },
+    "dependencies": "Uses Mathlib’s natural-number totient, positive divisors, primality and sums.",
+    "domains": "All composite natural numbers satisfying both equations are included.",
+    "nonvacuity": "Sixty-five and two hundred nine satisfy both equations and the predicted factorization.",
+    "preparer": "site-publication-2c21b1b3f746e6d2146c6120c2781ff9f2fdb83b",
+    "reviewer": "site-review-EgFziY18h-TRW1dN4eKyTuDjlbhmfC4zIXC2tN5QORg",
+    "source_sha256": "44cf4b07aeefd05681a793c7ba531cd67bf14204a5c62559e18788408bf03848",
+    "target_digest": "f470ba3a0c25f6d9000f93c871aa23e2ee80b097172b70eb0d2e14747c2fa13a"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Jud McCranie"
+    ],
+    "locator": "McCranie comment, line 6, converse conjecture",
+    "path": "README.md",
+    "prior_credit": "Jud McCranie proposed the converse. Later work established the squarefree restriction.",
+    "revision": "2c21b1b3f746e6d2146c6120c2781ff9f2fdb83b",
+    "sha256": "44cf4b07aeefd05681a793c7ba531cd67bf14204a5c62559e18788408bf03848"
+  },
+  "source_digest": "44cf4b07aeefd05681a793c7ba531cd67bf14204a5c62559e18788408bf03848",
+  "sources": {
+    "README.md": {
+      "sha256": "44cf4b07aeefd05681a793c7ba531cd67bf14204a5c62559e18788408bf03848"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Totient\nimport Mathlib.NumberTheory.Divisors\n\nopen scoped BigOperators\n\ndef a056777Sigma (n : ℕ) : ℕ := ∑ d ∈ n.divisors, d\n\ndef a056777Member (n : ℕ) : Prop :=\n  1 < n ∧ ¬ n.Prime ∧ (n + 12).totient = n.totient + 12 ∧\n  a056777Sigma (n + 12) = a056777Sigma n + 12\n\ndef a056777PrimeQuartet (p : ℕ) : Prop :=\n  p.Prime ∧ (p + 2).Prime ∧ (p + 6).Prime ∧ (p + 8).Prime\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, a056777Member n → ∃ p : ℕ, a056777PrimeQuartet p ∧ n = p * (p + 8)\n",
+    "state": "preparing",
+    "target_digest": "f470ba3a0c25f6d9000f93c871aa23e2ee80b097172b70eb0d2e14747c2fa13a"
+  },
+  "target_id": "proposition"
+}
